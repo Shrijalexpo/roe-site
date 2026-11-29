@@ -1,2 +1,2 @@
-b4090ad0caa88be438cfbea61db0ae7b729b5bd6a374ac21fd8cdf1e6320e383  roe-site/report.json
-20576e8c5b4a47007c11b62dfb3d2fa9e2d877544c94ae368718f582f53762ed  roe-site/maze/data.json
+b4090ad0caa88be438cfbea61db0ae7b729b5bd6a374ac21fd8cdf1e6320e383  report.json
+20576e8c5b4a47007c11b62dfb3d2fa9e2d877544c94ae368718f582f53762ed  maze/data.json
