@@ -1,0 +1,17 @@
+order,region,item,qty,price
+A100,North,vada,1,42
+A101,East,samosa,1,26
+A102,North,vada,9,42
+A103,North,samosa,5,26
+A104,North,samosa,5,26
+A105,South,vada,5,42
+A106,West,dosa,6,75
+A107,North,samosa,2,26
+A108,West,juice,1,90
+A109,East,samosa,3,26
+A110,South,vada,2,42
+A111,North,vada,4,42
+A112,North,lassi,6,78
+A113,North,samosa,1,26
+A114,South,vada,1,42
+A115,North,lassi,5,78
